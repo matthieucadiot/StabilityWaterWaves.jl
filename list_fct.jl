@@ -15,7 +15,7 @@ const ϵ0 = sqrt(m̄ + I"0.1")
 const ii = complex(I"0",I"1")
 
 
-#### Approximations of (Q₂,η₁,η₂) and (Q/25,η) in Theorems 8.2 and 8.3 of [2], and associated radii
+#### Approximations of (Q₂,η₁,η₂) and (Q/25,η) in Theorems 9.2 and 9.3 of [2], and associated radii
 const U_local = setprecision(256) do
     load(joinpath(@__DIR__,"data","U_local.jld2"),"V_cheb")
 end
